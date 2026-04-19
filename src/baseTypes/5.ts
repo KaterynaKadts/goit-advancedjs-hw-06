@@ -3,5 +3,13 @@
   І так само визначте змінну, яка може приймати тільки одне з двох рядкових значень: 'enable' або 'disable' (literal type)?
 */
 
-let union;
-let literal;
+// let union;
+//  let literal;
+
+// Union 
+let mixed: string | number;
+
+// Literal 
+let status: 'enable' | 'disable';
+
+export {};
